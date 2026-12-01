@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 Data & Database Specialist based in Mirpur, AJK, and an IT undergraduate at Mirpur University of Science and Technology (MUST) (expected graduation: 2029), currently working as an IT Intern (Database Specialist) at MUST's Network and Telecommunications Center focusing on SQL database maintenance, data cleaning and sorting, and software/system troubleshooting[cite: 1, 2].
+- 💡 Data & Database Specialist based in Mirpur, AJK, and an IT undergraduate at Mirpur University of Science and Technology (MUST), currently working as an IT Intern  focusing on SQL database maintenance, data cleaning and sorting, and software/system troubleshooting[cite: 1, 2].
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
